@@ -1,0 +1,24 @@
+name: ai-delivery-routing
+version: 1.0
+
+endpoints:
+  reset: /reset
+  step: /step
+  state: /state
+
+actions:
+  next_stop_id: int
+
+state:
+  vehicle_location: tuple
+  deliveries: list
+  remaining_capacity: int
+  traffic: str
+  weather: str
+
+reward_range: [0.0, 1.0]
+
+tasks:
+  - easy
+  - medium
+  - hard
